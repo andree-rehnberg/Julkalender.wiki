@@ -1,1 +1,1 @@
-Vi vill skapa en snölykta där varje snöboll är en lucka i julkalendern, vi vill även ha ett långsamt snöfall över skärmen.
+Vi vill skapa en snölykta där varje snöboll är en lucka i julkalendern, vi vill även ha ett långsamt snöfall över skärmen. Innehållet i luckorna ska rikta sig mot studenterna på MaH.
