@@ -28,8 +28,28 @@ What is the name of this movie?
 1.Snoopy X.The Thief 2.The Grinch
 13. There are 365 days in a year. What number is Christmas Day?
 1.23 X.24 2.25
-14.
-
+14.How many points does a snowflake have?
+1.9 X.6 2.8
+15.How many lights do a classic electrical adventsljusstake have?
+1.7 x.10 2.9
+16. What was the Christmas gift of the year 2008 in Sweden?
+1.GPS X.TV 2.Experience 
+17.When does the "Day of the gingerbreadcookie" occur?
+1.9dec X.13dec 2.20dec
+18.What year did Kalle Ankas julafton premiere?
+1.1959 X.1969 2.1979
+19.Who many pralines fit in the Aladdin box of chocolate?
+1.15 X.20 2.25
+20.How do you say "Merry Christmas" in Italian?
+1.Feliz Navidad x.Buon Natale 2.Frohe Weihnachten
+21.What Swedish group sang the song Happy New Year?
+1.Europe X.ABBA 2.Roxette
+22.What is Santas Clauses name in Spanish?
+1.Papa Navidad X.Papa Joel 2.Papa Noel
+23.http://i.imgur.com/eIo2m40.jpg
+What is the name of this movie?
+1.Home Alone X.Home Again 2.Chrismas trouble
+24.
 
 
  
