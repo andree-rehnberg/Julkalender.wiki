@@ -1,5 +1,3 @@
-![](http://i.imgur.com/860oTKq.jpg)
-
 ### 1."Sunes Jul" aired as a christmas calendar on SVT 1991, what is the name of Sunes father?
 1.Sven X.Rudolf 2.Lars
 ### 2.What year did the swedish christmas calendar "Teskedsgumman" air on SVT for the first time?
@@ -17,7 +15,7 @@
 ###8.If two people meet under this plant they shall kiss, what is the name of the plant?
 1.Pinetree X.Mistletoe 2.Rose
 
-###9.http://i.imgur.com/NP4EEqH.jpg
+###9.
 What is the name of this movie?
 1.Love actually X. Christmas morning 2. Love
 ###10.How many Wise Men brought gifts to Jesus?
