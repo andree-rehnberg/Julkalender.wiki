@@ -6,4 +6,4 @@ Vi använder oss av minute() (som utgår ifrån systemtiden) och modulo för att
 
 * När dagens lucka öppnas automatiskt börjar inte nedräkningen för svaret men en gång utan man måste vänta en minut innan den nedräkningen börjar.
 
-* Om dagens fråga öppnas samtidigt som man har en annan fråga öppen kommer den frågan man kollar på att bytas ut mot dagens
+* Om dagens fråga öppnas samtidigt som man har en annan fråga öppen kommer den frågan man kollar på att bytas ut mot dagens.
