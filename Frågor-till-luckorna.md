@@ -14,9 +14,7 @@
 1.Arne Weise X.Gina Dirawi 2.Peter Magnusson
 ###8.If two people meet under this plant they shall kiss, what is the name of the plant?
 1.Pinetree X.Mistletoe 2.Rose
-
-###9.
-At what date does Lucia occur?
+###9.At what date does Lucia occur?
 1.13th of December X. 16th of December 2. 18th of December
 ###10.How many Wise Men brought gifts to Jesus?
 1.5 X.2 2.3
