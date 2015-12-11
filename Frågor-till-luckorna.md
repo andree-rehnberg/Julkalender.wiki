@@ -19,7 +19,7 @@
 ###10.How many Wise Men brought gifts to Jesus?
 1.5 X.2 2.3
 ###11.What's the second line of "I'm dreaming of a white Christmas"?
-1.Just like the ones I used to know X.Just like the ones I used to go 2.Just like the ones I used to have
+1.Just like the ones I used to know X.Just like the ones I'm dreaming of 2.Just like the ones I used to have
 ###12. Who is rumored to have stolen Christmas?
 1.Snoopy X.The Thief 2.The Grinch
 ###13. On what date is Christmas Day?
